@@ -1,0 +1,10 @@
+/dist/
+/build/
+/*.spec
+__pycache__/
+*.pyc
+*.pyo
+*.bak-*
+fps_unlocker_settings.ini
+.DS_Store
+Thumbs.db
